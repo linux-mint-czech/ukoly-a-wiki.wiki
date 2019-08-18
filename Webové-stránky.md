@@ -1,6 +1,6 @@
 # Linux-Mint-Czech.cz
 
-Monitoring: https://status.linux-mint-czech.cz/
+- Monitoring: https://status.linux-mint-czech.cz/
 
 ## Subdomény
 
