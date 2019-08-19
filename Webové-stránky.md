@@ -14,7 +14,7 @@
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Michal Stanke](https://github.com/MikkCZ/)
     - kamowski
-    - redhawk
+    - [redhawk](https://github.com/redhawk75/)
 
 #### Vydání nové verze Mintu
 
