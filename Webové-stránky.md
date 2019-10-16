@@ -1,7 +1,5 @@
 # Linux-Mint-Czech.cz
 
-- Monitoring: https://status.linux-mint-czech.cz/
-
 ## Subdomény
 
 ### WWW (hlavní web)
@@ -41,5 +39,35 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 
 - Administrace: https://muj.cesky-hosting.cz/
 - SFTP/SSHFS přístup:
+    - [Lukáš Kvídera](https://github.com/sgflt)
+    - [Michal Stanke](https://github.com/MikkCZ/)
+
+## Služby
+
+### Uptime Robot
+
+- Status stránka: https://status.linux-mint-czech.cz/
+- Administrace: https://uptimerobot.com/dashboard/
+- Správci:
+    - [Michal Stanke](https://github.com/MikkCZ/)
+
+### Google Analytics
+
+- Administrace: https://analytics.google.com/
+- Správci:
+    - [Lukáš Kvídera](https://github.com/sgflt)
+    - [Michal Stanke](https://github.com/MikkCZ/)
+
+### Google Search Console
+
+- Administrace: https://search.google.com/search-console/
+- Správci:
+    - [Lukáš Kvídera](https://github.com/sgflt)
+    - [Michal Stanke](https://github.com/MikkCZ/)
+
+### Google reCAPTCHA
+
+- Administrace: https://www.google.com/recaptcha/admin/
+- Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Michal Stanke](https://github.com/MikkCZ/)
