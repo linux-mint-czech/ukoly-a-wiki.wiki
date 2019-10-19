@@ -12,7 +12,9 @@
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Michal Stanke](https://github.com/MikkCZ/)
     - kamowski
-    - [redhawk](https://github.com/redhawk75/)
+    - [Tomáš Roj](https://github.com/TomasRoj)
+    - [Richard Závodný](https://github.com/zavodnyrichard)
+    - Martin Orešanský
 
 #### Vydání nové verze Mintu
 
@@ -44,6 +46,14 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 
 ## Služby
 
+### GitHub
+- Správci:
+    - [Lukáš Kvídera](https://github.com/sgflt)
+    - [Michal Stanke](https://github.com/MikkCZ/)
+    - [Tomáš Roj](https://github.com/TomasRoj)
+    - [Richard Závodný](https://github.com/zavodnyrichard)
+    - Martin Orešanský
+
 ### Uptime Robot
 
 - Status stránka: https://status.linux-mint-czech.cz/
@@ -57,6 +67,9 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Michal Stanke](https://github.com/MikkCZ/)
+    - [Tomáš Roj](https://github.com/TomasRoj)
+    - [Richard Závodný](https://github.com/zavodnyrichard)
+    - Martin Orešanský
 
 ### Google Search Console
 
@@ -64,6 +77,9 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Michal Stanke](https://github.com/MikkCZ/)
+    - [Tomáš Roj](https://github.com/TomasRoj)
+    - [Richard Závodný](https://github.com/zavodnyrichard)
+    - Martin Orešanský
 
 ### Google reCAPTCHA
 
@@ -71,3 +87,6 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Michal Stanke](https://github.com/MikkCZ/)
+    - [Tomáš Roj](https://github.com/TomasRoj)
+    - [Richard Závodný](https://github.com/zavodnyrichard)
+    - Martin Orešanský
