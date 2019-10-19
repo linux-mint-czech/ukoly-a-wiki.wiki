@@ -13,7 +13,7 @@
     - kamowski
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
-    - Martin Orešanský
+    - [Martin Orešanský](https://github.com/MartyXi)
 
 #### Vydání nové verze Mintu
 
@@ -50,7 +50,7 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
-    - Martin Orešanský
+    - [Martin Orešanský](https://github.com/MartyXi)
 
 ### ~Uptime Robot~
 
@@ -64,7 +64,7 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
-    - Martin Orešanský
+    - [Martin Orešanský](https://github.com/MartyXi)
 
 ### Google Search Console
 
@@ -73,7 +73,7 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
-    - Martin Orešanský
+    - [Martin Orešanský](https://github.com/MartyXi)
 
 ### Google reCAPTCHA
 
@@ -82,4 +82,4 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
-    - Martin Orešanský
+    - [Martin Orešanský](https://github.com/MartyXi)
