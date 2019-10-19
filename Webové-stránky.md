@@ -54,12 +54,10 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
     - [Richard Závodný](https://github.com/zavodnyrichard)
     - Martin Orešanský
 
-### Uptime Robot
+### ~Uptime Robot~
 
-- Status stránka: https://status.linux-mint-czech.cz/
-- Administrace: https://uptimerobot.com/dashboard/
-- Správci:
-    - [Michal Stanke](https://github.com/MikkCZ/)
+- ~Status stránka: https://status.linux-mint-czech.cz/~
+- ~Administrace: https://uptimerobot.com/dashboard/~
 
 ### Google Analytics
 
