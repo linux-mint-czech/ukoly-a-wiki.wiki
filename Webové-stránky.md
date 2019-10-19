@@ -4,7 +4,7 @@
 
 ### WWW (hlavní web)
 
-- Hosting: [Český hosting](#Český-hosting)
+- Hosting: [Český hosting](#user-content-Český-hosting)
 - Systém: [WordPress](https://wordpress.org/)
 - Administrace: https://www.linux-mint-czech.cz/wp-admin/
 - Vzhled: [Mantra](https://github.com/linux-mint-czech/mantra-lmcz-child)
