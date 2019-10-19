@@ -66,7 +66,6 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 - Administrace: https://analytics.google.com/
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Michal Stanke](https://github.com/MikkCZ/)
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
     - Martin Orešanský
@@ -76,7 +75,6 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 - Administrace: https://search.google.com/search-console/
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Michal Stanke](https://github.com/MikkCZ/)
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
     - Martin Orešanský
@@ -86,7 +84,6 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 - Administrace: https://www.google.com/recaptcha/admin/
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Michal Stanke](https://github.com/MikkCZ/)
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
     - Martin Orešanský
