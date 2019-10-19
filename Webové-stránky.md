@@ -10,7 +10,6 @@
 - Vzhled: [Mantra](https://github.com/linux-mint-czech/mantra-lmcz-child)
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Michal Stanke](https://github.com/MikkCZ/)
     - kamowski
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
@@ -40,16 +39,15 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 ### Český hosting
 
 - Administrace: https://muj.cesky-hosting.cz/
+    - [Lukáš Kvídera](https://github.com/sgflt)
 - SFTP/SSHFS přístup:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Michal Stanke](https://github.com/MikkCZ/)
 
-## Služby
+## Další služby
 
 ### GitHub
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Michal Stanke](https://github.com/MikkCZ/)
     - [Tomáš Roj](https://github.com/TomasRoj)
     - [Richard Závodný](https://github.com/zavodnyrichard)
     - Martin Orešanský
