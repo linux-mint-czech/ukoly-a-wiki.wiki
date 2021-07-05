@@ -57,15 +57,6 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
     - [Lukáš Kvídera](https://github.com/sgflt)
     - [Michal Stanke](https://github.com/MikkCZ)
 
-### Google Search Console
-
-- Administrace: https://search.google.com/search-console/
-- Správci:
-    - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Tomáš Roj](https://github.com/TomasRoj)
-    - [Richard Závodný](https://github.com/zavodnyrichard)
-    - [Martin Orešanský](https://github.com/MartyXi)
-
 ### Google reCAPTCHA
 
 - Administrace: https://www.google.com/recaptcha/admin/
