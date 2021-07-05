@@ -11,9 +11,7 @@
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
     - kamowski
-    - [Tomáš Roj](https://github.com/TomasRoj)
-    - [Richard Závodný](https://github.com/zavodnyrichard)
-    - [Martin Orešanský](https://github.com/MartyXi)
+    - [Michal Stanke](https://github.com/MikkCZ)
 
 #### Vydání nové verze Mintu
 
@@ -40,31 +38,24 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 
 - Administrace: https://muj.cesky-hosting.cz/
     - [Lukáš Kvídera](https://github.com/sgflt)
+    - [Michal Stanke](https://github.com/MikkCZ)
 - SFTP/SSHFS přístup:
     - [Lukáš Kvídera](https://github.com/sgflt)
+    - [Michal Stanke](https://github.com/MikkCZ)
 
 ## Další služby
 
 ### GitHub
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Tomáš Roj](https://github.com/TomasRoj)
-    - [Richard Závodný](https://github.com/zavodnyrichard)
-    - [Martin Orešanský](https://github.com/MartyXi)
-
-### ~Uptime Robot~
-
-- ~Status stránka: https://status.linux-mint-czech.cz/~
-- ~Administrace: https://uptimerobot.com/dashboard/~
+    - [Michal Stanke](https://github.com/MikkCZ)
 
 ### Google Analytics
 
 - Administrace: https://analytics.google.com/
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Tomáš Roj](https://github.com/TomasRoj)
-    - [Richard Závodný](https://github.com/zavodnyrichard)
-    - [Martin Orešanský](https://github.com/MartyXi)
+    - [Michal Stanke](https://github.com/MikkCZ)
 
 ### Google Search Console
 
@@ -80,6 +71,4 @@ Na webu uvádíme ke stažení nejnovější podporovanou verzi Mintu. Jakmile j
 - Administrace: https://www.google.com/recaptcha/admin/
 - Správci:
     - [Lukáš Kvídera](https://github.com/sgflt)
-    - [Tomáš Roj](https://github.com/TomasRoj)
-    - [Richard Závodný](https://github.com/zavodnyrichard)
-    - [Martin Orešanský](https://github.com/MartyXi)
+    - [Michal Stanke](https://github.com/MikkCZ)
