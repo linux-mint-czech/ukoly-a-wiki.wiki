@@ -1,0 +1,1 @@
+### Tato wiki byla [přesunuta na GitLab](https://gitlab.com/OpenAlt/linux-mint-czech/ukoly-a-wiki/-/wikis). Zde uvedené informace nemusí být aktuální.
